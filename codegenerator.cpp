@@ -583,6 +583,7 @@ bool readTokenFile(const string& path, vector<Token>& tokens)
     return true;
 }
 
+#ifndef CODEGENERATOR_LIBRARY
 int main(int argc, char* argv[])
 {
     if (argc != 2 && argc != 3)
@@ -631,3 +632,4 @@ int main(int argc, char* argv[])
 
     return 0;
 }
+#endif
