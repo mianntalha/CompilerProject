@@ -10,7 +10,6 @@ bool readInteger(const string& text, long long& value)
 {
     if (text.empty())
         return false;
-
     char* end = NULL;
     value = strtoll(text.c_str(), &end, 10);
     return end != text.c_str() && *end == '\0' &&
